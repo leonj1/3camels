@@ -17,7 +17,10 @@ module.exports = function(config) {
       'libs/angular-animate/angular-animate.js',
       'libs/angular-mocks/angular-mocks.js',
       'libs/angular-ui-router/release/angular-ui-router.js',
-      'src/**/*.js',
+      'libs/angular-local-storage/dist/angular-local-storage.js',
+      'js/app/constants.js',
+      'js/app/startup.js',
+      'js/app/**/*.js',
       'test/spec/**/*.js'
     ],
 
@@ -36,12 +39,12 @@ module.exports = function(config) {
     // - PhantomJS
     // - IE (only Windows)
     browsers: [
-      'PhantomJS'
+      'jsdom'
     ],
 
     // Which plugins to enable
     plugins: [
-      'karma-phantomjs-launcher',
+      'karma-jsdom-launcher',
       'karma-jasmine'
     ],
 
